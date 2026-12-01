@@ -129,7 +129,14 @@ if(photoSlideshow){
 
 const scrollMotion=matchMedia('(prefers-reduced-motion: reduce)');
 if(!scrollMotion.matches && 'IntersectionObserver' in window){
- const revealTargets=document.querySelectorAll('.story .section-heading,.story-photo,.signature-image,.signature-copy,.table-copy,.menu-tile,.journal,.brand-wide,.editorial-section>div,.brand-pair>img,.brand-pair>div,.page-end,.product-editorial>img,.product-editorial>div,.shop-card,.shop-information');
+ const revealTargets=document.querySelectorAll(`
+  .story .section-heading, .story-photo, .signature-image, .signature-copy,
+  .table-copy, .menu-tile, .journal, .brand-wide, .editorial-section > div,
+  .brand-pair > img, .brand-pair > div, .page-end, .product-editorial > img,
+  .product-editorial > div, .shop-card, .shop-buying-cards > article, .shop-information,
+  .manufacturing-intro, .manufacturing-card, .manufacturing-details .process-heading,
+  .process-story > .process-scene > figure, .facility-grid, .manufacturing-other .process-gallery
+ `);
  const revealObserver=new IntersectionObserver(entries=>{
   entries.forEach(entry=>{
    // Keep observing after entry so leaving and returning always replays the motion.
