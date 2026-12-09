@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://1977veteran.github.io/sitemap.xml
+Sitemap: https://1977veteran.com/sitemap.xml
